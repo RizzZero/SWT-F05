@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=windows-1252">
+    <link rel="stylesheet" type="text/css" href="../style.css">
+</head>
+<body>
+
+
+<h1>Participant.java</h1>
+
+<table class="src">
+
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_1'/>
+1
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_1'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>package edu.university.enrollment;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_2'/>
+2
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_2'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_3'/>
+3
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_3'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>import java.util.Objects;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_4'/>
+4
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_4'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_5'/>
+5
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_5'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>/** A person requesting a place in a course. */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_6'/>
+6
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_6'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>public class Participant {</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_7'/>
+7
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_7'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private final String id;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_8'/>
+8
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_8'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private final int age;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_9'/>
+9
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_9'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private final int completedCourses;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_10'/>
+10
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_10'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private final boolean blacklisted;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_11'/>
+11
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_11'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    private final boolean placementTestPassed;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_12'/>
+12
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_12'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_13'/>
+13
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_13'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public Participant(String id, int age, int completedCourses,</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_14'/>
+14
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_14'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>                       boolean blacklisted, boolean placementTestPassed) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_15'/>
+15
+</td>
+<td class='survived'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_15'>5</a>
+<span>
+
+1. &#60;init&#62; : replaced call to java/util/Objects::requireNonNull with argument &rarr; SURVIVED<br/>
+
+2. &#60;init&#62; : Removed assignment to member variable id &rarr; KILLED<br/>
+
+3. &#60;init&#62; : removed call to java/util/Objects::requireNonNull &rarr; KILLED<br/>
+
+4. &#60;init&#62; : removed call to java/lang/String::trim &rarr; KILLED<br/>
+
+5. &#60;init&#62; : replaced call to java/lang/String::trim with receiver &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='survived'>        this.id = Objects.requireNonNull(id, &#34;id&#34;).trim();</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_16'/>
+16
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_16'>1</a>
+<span>
+
+1. &#60;init&#62; : Removed assignment to member variable age &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        this.age = age;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_17'/>
+17
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_17'>1</a>
+<span>
+
+1. &#60;init&#62; : Removed assignment to member variable completedCourses &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        this.completedCourses = completedCourses;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_18'/>
+18
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_18'>1</a>
+<span>
+
+1. &#60;init&#62; : Removed assignment to member variable blacklisted &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        this.blacklisted = blacklisted;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_19'/>
+19
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_19'>1</a>
+<span>
+
+1. &#60;init&#62; : Removed assignment to member variable placementTestPassed &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        this.placementTestPassed = placementTestPassed;</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_20'/>
+20
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_20'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_21'/>
+21
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_21'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_22'/>
+22
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_22'>1</a>
+<span>
+
+1. getId : replaced return value with &#34;&#34; for edu/university/enrollment/Participant::getId &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>    public String getId() { return id; }</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_23'/>
+23
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_23'>1</a>
+<span>
+
+1. getAge : replaced int return with 0 for edu/university/enrollment/Participant::getAge &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>    public int getAge() { return age; }</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_24'/>
+24
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_24'>1</a>
+<span>
+
+1. getCompletedCourses : replaced int return with 0 for edu/university/enrollment/Participant::getCompletedCourses &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>    public int getCompletedCourses() { return completedCourses; }</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_25'/>
+25
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_25'>2</a>
+<span>
+
+1. isBlacklisted : replaced boolean return with false for edu/university/enrollment/Participant::isBlacklisted &rarr; KILLED<br/>
+
+2. isBlacklisted : replaced boolean return with true for edu/university/enrollment/Participant::isBlacklisted &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>    public boolean isBlacklisted() { return blacklisted; }</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_26'/>
+26
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_26'>2</a>
+<span>
+
+1. hasPassedPlacementTest : replaced boolean return with false for edu/university/enrollment/Participant::hasPassedPlacementTest &rarr; KILLED<br/>
+
+2. hasPassedPlacementTest : replaced boolean return with true for edu/university/enrollment/Participant::hasPassedPlacementTest &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>    public boolean hasPassedPlacementTest() { return placementTestPassed; }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_27'/>
+27
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_27'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_28'/>
+28
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_28'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /** Maximum discount available to a regular participant. */</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_29'/>
+29
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_29'>7</a>
+<span>
+
+1. getMaximumDiscountPercent : removed conditional - replaced comparison check with true &rarr; KILLED<br/>
+
+2. getMaximumDiscountPercent : negated conditional &rarr; KILLED<br/>
+
+3. getMaximumDiscountPercent : changed conditional boundary &rarr; KILLED<br/>
+
+4. getMaximumDiscountPercent : replaced int return with 0 for edu/university/enrollment/Participant::getMaximumDiscountPercent &rarr; KILLED<br/>
+
+5. getMaximumDiscountPercent : Substituted 5 with 6 &rarr; KILLED<br/>
+
+6. getMaximumDiscountPercent : Substituted 15 with 16 &rarr; KILLED<br/>
+
+7. getMaximumDiscountPercent : removed conditional - replaced comparison check with false &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>    public int getMaximumDiscountPercent() { return completedCourses &#62; 0 ? 15 : 5; }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_30'/>
+30
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_30'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_31'/>
+31
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_31'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    /** Regular participants must pass the placement test for an advanced course. */</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_32'/>
+32
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_32'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public boolean satisfiesCoursePrerequisite(boolean advancedCourse) {</span></pre></td></tr>
+
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_33'/>
+33
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_33'>9</a>
+<span>
+
+1. satisfiesCoursePrerequisite : removed conditional - replaced equality check with false &rarr; KILLED<br/>
+
+2. satisfiesCoursePrerequisite : removed conditional - replaced equality check with true &rarr; KILLED<br/>
+
+3. satisfiesCoursePrerequisite : negated conditional &rarr; KILLED<br/>
+
+4. satisfiesCoursePrerequisite : removed conditional - replaced equality check with false &rarr; KILLED<br/>
+
+5. satisfiesCoursePrerequisite : removed conditional - replaced equality check with true &rarr; KILLED<br/>
+
+6. satisfiesCoursePrerequisite : Substituted 1 with 0 &rarr; KILLED<br/>
+
+7. satisfiesCoursePrerequisite : replaced boolean return with true for edu/university/enrollment/Participant::satisfiesCoursePrerequisite &rarr; KILLED<br/>
+
+8. satisfiesCoursePrerequisite : Substituted 0 with 1 &rarr; KILLED<br/>
+
+9. satisfiesCoursePrerequisite : negated conditional &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return !advancedCourse || placementTestPassed;</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_34'/>
+34
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_34'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@71b0289b_35'/>
+35
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_35'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>}</span></pre></td></tr>
+
+
+
+<tr><td></td><td></td><td><h2>Mutations</h2></td></tr>
+
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_15'>15</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_15'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[method:storesScholarshipFieldsAndInheritsIdNormalization()]</span></span> Removed assignment to member variable id &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#3]</span></span> removed call to java/util/Objects::requireNonNull &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>3.<span><b>3</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[method:storesScholarshipFieldsAndInheritsIdNormalization()]</span></span> removed call to java/lang/String::trim &rarr; KILLED</span>
+</div> <p class='SURVIVED'><span class='pop'>4.<span><b>4</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>none</span></span> replaced call to java/util/Objects::requireNonNull with argument &rarr; SURVIVED</span>
+<a title="Click to view covering tests" class="view-covered-by-tests" onClick="document.getElementById('MutationIdentifier-[location=Location-[clazz=edu.university.enrollment.Participant,-method=<init>,-methodDesc=(Ljava/lang/String;IIZZ)V],-indexes=[10],-mutator=org.pitest.mutationtest.engine.gregor.mutators.experimental.ArgumentPropagationMutator]').style.display=(document.getElementById('MutationIdentifier-[location=Location-[clazz=edu.university.enrollment.Participant,-method=<init>,-methodDesc=(Ljava/lang/String;IIZZ)V],-indexes=[10],-mutator=org.pitest.mutationtest.engine.gregor.mutators.experimental.ArgumentPropagationMutator]').style.display == 'block')?'none':'block';">Covering tests</a>
+<div class="covered-tests" id="MutationIdentifier-[location=Location-[clazz=edu.university.enrollment.Participant,-method=<init>,-methodDesc=(Ljava/lang/String;IIZZ)V],-indexes=[10],-mutator=org.pitest.mutationtest.engine.gregor.mutators.experimental.ArgumentPropagationMutator]" style="display:none;">Covered by tests:
+<ul>
+<li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#7]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[method:nullIdIsInvalidAtConstruction()]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#9]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#7]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[method:rejectsNullIdThroughBaseConstructor()]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#8]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#8]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:rejectsNullId()]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[method:storesScholarshipFieldsAndInheritsIdNormalization()]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#10]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:trimsIdAndStoresConstructorValues()]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:regularLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:firstPriceMultiplicationOverflowBoundary(long, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blankIdsAreRejected(java.lang.String)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:firstPriceMultiplicationOverflowBoundary(long, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blankIdsAreRejected(java.lang.String)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFivePercent(int, int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFifteenPercent(int, int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blankIdsAreRejected(java.lang.String)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFifteenPercent(int, int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blankIdsAreRejected(java.lang.String)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFivePercent(int, int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[method:maximumLongPriceOverflow()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:rejectsEmptyAndWhitespaceOnlyIds(java.lang.String)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFivePercent(int, int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFifteenPercent(int, int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:retainsOutOfRangeValuesForEnrollmentValidation()]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:regularLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:firstPriceMultiplicationOverflowBoundary(long, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:regularLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P01_blankId()]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountSaturationBoundary(int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[method:directPricingDoesNotValidateRegistrationFields()]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountSaturationBoundary(int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:directPricingDiscountCap(int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:directPricingDiscountCap(int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C04_ABC_true_eligibleRegularParticipant()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:directPricingDiscountCap(int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:rejectsEmptyAndWhitespaceOnlyIds(java.lang.String)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C02_B_false_placementNotPassed()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountSaturationBoundary(int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C01_A_false_noCompletedCourses()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:regularPrerequisitePartitions(boolean, boolean, boolean)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P02_ageBelowMinimum()]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P04_blacklistedParticipant()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:completedCourseBoundaries(int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blacklistPartitions(boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P03_ageAboveMaximum()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:validatesHistoryAndStoresPriceForValidHistory(int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:regularPrerequisitePartitions(boolean, boolean, boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:invalidCancellationPreservesState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:regularPrerequisitePartitions(boolean, boolean, boolean)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P06_failedPrerequisite()]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:ineligiblePaymentPartitions(java.lang.String)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C05_D_true_olderScholarshipParticipant()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:regularPrerequisitePartitions(boolean, boolean, boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P09_scholarshipAboveMaximum()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:completedCourseBoundaries(int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:nonblankIdLengthBoundary(java.lang.String)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:completedCourseBoundaries(int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[method:normalizedDuplicateAndCaseSensitiveIds()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blacklistPartitions(boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:completedCourseBoundaries(int, long)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P08_negativeScholarship()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:validatesHistoryAndStoresPriceForValidHistory(int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:rejectsBlacklistedParticipantsEvenWhenCourseIsFull()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[method:capacityDependentRegistrationBoundary()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P07_validRegularParticipant()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:nonblankIdLengthBoundary(java.lang.String)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:rejectsEmptyAndWhitespaceOnlyIds(java.lang.String)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:successfulPaymentResetsFailureCounter(int)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P05_negativeCompletedCourses()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:failedPaymentThreshold(int)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:directPricingUsesRawInputsWithoutEnrollmentValidation()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:validatesHistoryAndStoresPriceForValidHistory(int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[method:acceptedPaymentEnrollsParticipant()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:lockDeadlineOverflowBoundary(long, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:failedPaymentThreshold(int)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[method:repeatedEarlyAttemptsPreserveLockedState()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[method:overflowedDeadlinePermitsImmediateRetry()]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:failedPaymentThreshold(int)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C03_CD_false_olderRegularParticipant()]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:ineligiblePaymentPartitions(java.lang.String)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:usesNormalizedCaseSensitiveIdsAndIgnoresDuplicateRegistrations()]</li> <li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[method:prerequisiteWaiverDoesNotReplacePlacementForLoyalty()]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:successfulPaymentResetsFailureCounter(int)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#7]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#8]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:characterizesLockDeadlineOverflowAtLargestEpochMinute()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:fillsMultipleSeatsAndWaitlistsAtCapacity()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:acceptedPaymentAtLockBoundary(long, boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:declinedPaymentAtLockBoundary(long, int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:zeroAmountStillRequiresAnAcceptedPayment()]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:lockDeadlineOverflowBoundary(long, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:failedPaymentThreshold(int)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:declinedPaymentAtLockBoundary(long, int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:acceptedPaymentAtLockBoundary(long, boolean)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:lockDeadlineOverflowBoundary(long, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:invalidCancellationPreservesState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:invalidCancellationPreservesState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:queriesAndPricingDoNotUnlockParticipant()]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:characterizesPriceOverflowAtLargestAcceptedBasePrice()]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:acceptedPaymentAtLockBoundary(long, boolean)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:transitionPairLockThenFailedRecovery()]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:ineligiblePaymentPartitions(java.lang.String)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:acceptsPaymentAfterTwoFailuresAndResetsAttemptCounter()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:lookupUsesExactStoredKey()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:pendingCancellationReleasesSeatWithoutPromotion()]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:ineligiblePaymentPartitions(java.lang.String)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:refundWithEmptyWaitlistReleasesTheSeat()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:failedPaymentAtUnlockImmediatelyRelocksWithRetainedAttemptCount()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#6]</li> <li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:declinedPaymentAtLockBoundary(long, int, long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#5]</li> <li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:refundQueueSizeBoundary(int)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:enforcesAdvancedPrerequisiteWithPlacementOrScholarshipWaiver()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#4]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:transitionPairLockThenSuccessfulRecovery()]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:refundQueueSizeBoundary(int)]/[test-template-invocation:#3]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:cancellingPendingPaymentFreesSeatWithoutPromotingWaitlist()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:rejectsPaymentForWaitlistedRejectedAndCancelledRecordsWithoutAudit()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:exposesAnImmutableWaitlistSnapshotAndUnmodifiableLiveAuditLog()]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:cancelledWaiterIsSkippedDuringFifoPromotion()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:unlocksOnlyWhenPayIsCalledAtOrAfterTheDeadline(long)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:refundQueueSizeBoundary(int)]/[test-template-invocation:#2]</li> <li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:transitionPairPromotionThenPayment()]</li> <li>edu.university.enrollment.mutation.WaitlistMutationTest.[engine:junit-jupiter]/[class:edu.university.enrollment.mutation.WaitlistMutationTest]/[method:M3_rejectedRecordMustNotBePromoted()]</li> <li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P10_validScholarshipParticipant()]</li> <li>edu.university.enrollment.mutation.WaitlistMutationTest.[engine:junit-jupiter]/[class:edu.university.enrollment.mutation.WaitlistMutationTest]/[method:M2_missingRecordMustBeSkipped()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:enrolledCancellationsRefundAndPromoteOneParticipantInFifoOrder()]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:unlocksOnlyWhenPayIsCalledAtOrAfterTheDeadline(long)]/[test-template-invocation:#1]</li> <li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:reportsTheFirstValidationFailureAndKeepsRejectedIdProcessed()]</li> 
+</ul>
+</div></div> <p class='KILLED'><span class='pop'>5.<span><b>5</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[method:storesScholarshipFieldsAndInheritsIdNormalization()]</span></span> replaced call to java/lang/String::trim with receiver &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_16'>16</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_16'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:trimsIdAndStoresConstructorValues()]</span></span> Removed assignment to member variable age &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_17'>17</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_17'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#3]</span></span> Removed assignment to member variable completedCourses &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_18'>18</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_18'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:trimsIdAndStoresConstructorValues()]</span></span> Removed assignment to member variable blacklisted &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_19'>19</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_19'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>&#60;init&#62;<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#4]</span></span> Removed assignment to member variable placementTestPassed &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_22'>22</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_22'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>getId<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[method:storesScholarshipFieldsAndInheritsIdNormalization()]</span></span> replaced return value with &#34;&#34; for edu/university/enrollment/Participant::getId &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_23'>23</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_23'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>getAge<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:trimsIdAndStoresConstructorValues()]</span></span> replaced int return with 0 for edu/university/enrollment/Participant::getAge &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_24'>24</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_24'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>getCompletedCourses<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:trimsIdAndStoresConstructorValues()]</span></span> replaced int return with 0 for edu/university/enrollment/Participant::getCompletedCourses &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_25'>25</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_25'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>isBlacklisted<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:trimsIdAndStoresConstructorValues()]</span></span> replaced boolean return with false for edu/university/enrollment/Participant::isBlacklisted &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>isBlacklisted<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:retainsOutOfRangeValuesForEnrollmentValidation()]</span></span> replaced boolean return with true for edu/university/enrollment/Participant::isBlacklisted &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_26'>26</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_26'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>hasPassedPlacementTest<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:retainsOutOfRangeValuesForEnrollmentValidation()]</span></span> replaced boolean return with false for edu/university/enrollment/Participant::hasPassedPlacementTest &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>hasPassedPlacementTest<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:trimsIdAndStoresConstructorValues()]</span></span> replaced boolean return with true for edu/university/enrollment/Participant::hasPassedPlacementTest &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_29'>29</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_29'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>getMaximumDiscountPercent<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#1]</span></span> removed conditional - replaced comparison check with true &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>getMaximumDiscountPercent<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#1]</span></span> negated conditional &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>3.<span><b>3</b><br/><b>Location : </b>getMaximumDiscountPercent<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#2]</span></span> changed conditional boundary &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>4.<span><b>4</b><br/><b>Location : </b>getMaximumDiscountPercent<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#1]</span></span> replaced int return with 0 for edu/university/enrollment/Participant::getMaximumDiscountPercent &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>5.<span><b>5</b><br/><b>Location : </b>getMaximumDiscountPercent<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#1]</span></span> Substituted 5 with 6 &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>6.<span><b>6</b><br/><b>Location : </b>getMaximumDiscountPercent<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#3]</span></span> Substituted 15 with 16 &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>7.<span><b>7</b><br/><b>Location : </b>getMaximumDiscountPercent<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#3]</span></span> removed conditional - replaced comparison check with false &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@71b0289b_33'>33</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@71b0289b_33'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#3]</span></span> removed conditional - replaced equality check with false &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#1]</span></span> removed conditional - replaced equality check with true &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>3.<span><b>3</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#3]</span></span> negated conditional &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>4.<span><b>4</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#4]</span></span> removed conditional - replaced equality check with false &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>5.<span><b>5</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#3]</span></span> removed conditional - replaced equality check with true &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>6.<span><b>6</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#2]</span></span> Substituted 1 with 0 &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>7.<span><b>7</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#3]</span></span> replaced boolean return with true for edu/university/enrollment/Participant::satisfiesCoursePrerequisite &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>8.<span><b>8</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#3]</span></span> Substituted 0 with 1 &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>9.<span><b>9</b><br/><b>Location : </b>satisfiesCoursePrerequisite<br/><b>Killed by : </b>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#3]</span></span> negated conditional &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+</table>
+
+
+<h2>Active mutators</h2>
+<ul>
+
+<li class='mutator'>CONDITIONALS_BOUNDARY</li>
+
+<li class='mutator'>CONSTRUCTOR_CALLS</li>
+
+<li class='mutator'>EMPTY_RETURNS</li>
+
+<li class='mutator'>EXPERIMENTAL_ARGUMENT_PROPAGATION</li>
+
+<li class='mutator'>EXPERIMENTAL_BIG_DECIMAL</li>
+
+<li class='mutator'>EXPERIMENTAL_BIG_INTEGER</li>
+
+<li class='mutator'>EXPERIMENTAL_MEMBER_VARIABLE</li>
+
+<li class='mutator'>EXPERIMENTAL_NAKED_RECEIVER</li>
+
+<li class='mutator'>EXPERIMENTAL_REMOVE_SWITCH_MUTATOR_[0-99]</li>
+
+<li class='mutator'>EXPERIMENTAL_SWITCH</li>
+
+<li class='mutator'>FALSE_RETURNS</li>
+
+<li class='mutator'>INCREMENTS</li>
+
+<li class='mutator'>INLINE_CONSTS</li>
+
+<li class='mutator'>INVERT_NEGS</li>
+
+<li class='mutator'>MATH</li>
+
+<li class='mutator'>NEGATE_CONDITIONALS</li>
+
+<li class='mutator'>NON_VOID_METHOD_CALLS</li>
+
+<li class='mutator'>NULL_RETURNS</li>
+
+<li class='mutator'>PRIMITIVE_RETURNS</li>
+
+<li class='mutator'>REMOVE_CONDITIONALS_EQUAL_ELSE</li>
+
+<li class='mutator'>REMOVE_CONDITIONALS_EQUAL_IF</li>
+
+<li class='mutator'>REMOVE_CONDITIONALS_ORDER_ELSE</li>
+
+<li class='mutator'>REMOVE_CONDITIONALS_ORDER_IF</li>
+
+<li class='mutator'>REMOVE_INCREMENTS</li>
+
+<li class='mutator'>TRUE_RETURNS</li>
+
+<li class='mutator'>VOID_METHOD_CALLS</li>
+
+</ul>
+
+<h2>Tests examined</h2>
+<ul>
+<li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:returnsMaximumDiscountBasedOnCompletedCourses(int, int)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#7] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#10] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#9] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#8] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#6] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#6] (1 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:selectsTheGreaterOfRegularDiscountAndScholarship(int, int, int)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:regularLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFivePercent(int, int, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:firstPriceMultiplicationOverflowBoundary(long, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#2] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[method:maximumLongPriceOverflow()] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFivePercent(int, int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:firstPriceMultiplicationOverflowBoundary(long, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFifteenPercent(int, int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:regularLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFivePercent(int, int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:firstPriceMultiplicationOverflowBoundary(long, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#4] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFifteenPercent(int, int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:priceRoundingAndZeroBoundary(long, long)]/[test-template-invocation:#5] (1 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:regularLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:roundsDiscountDownUsingIntegerArithmetic(long, long)]/[test-template-invocation:#3] (1 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipVersusFifteenPercent(int, int, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountSaturationBoundary(int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:directPricingDiscountCap(int, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[method:directPricingDoesNotValidateRegistrationFields()] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountPartitions(int, boolean, int, boolean, long)]/[test-template-invocation:#6] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C04_ABC_true_eligibleRegularParticipant()] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountSaturationBoundary(int, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:directPricingDiscountCap(int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:directPricingDiscountCap(int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C02_B_false_placementNotPassed()] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:loyaltyDiscountSaturationBoundary(int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C01_A_false_noCompletedCourses()] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[test-template:scholarshipLoyaltyAgeBoundary(int, long)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:regularPrerequisitePartitions(boolean, boolean, boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:regularPrerequisitePartitions(boolean, boolean, boolean)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C05_D_true_olderScholarshipParticipant()] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:completedCourseBoundaries(int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[method:normalizedDuplicateAndCaseSensitiveIds()] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blacklistPartitions(boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:completedCourseBoundaries(int, long)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:regularPrerequisitePartitions(boolean, boolean, boolean)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:completedCourseBoundaries(int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:validatesHistoryAndStoresPriceForValidHistory(int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:nonblankIdLengthBoundary(java.lang.String)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:failedPaymentThreshold(int)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:rejectsBlacklistedParticipantsEvenWhenCourseIsFull()] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:directPricingUsesRawInputsWithoutEnrollmentValidation()] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:validatesHistoryAndStoresPriceForValidHistory(int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[method:capacityDependentRegistrationBoundary()] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[method:acceptedPaymentEnrollsParticipant()] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#3] (1 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P07_validRegularParticipant()] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:nonblankIdLengthBoundary(java.lang.String)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:lockDeadlineOverflowBoundary(long, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:successfulPaymentResetsFailureCounter(int)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:failedPaymentThreshold(int)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:acceptedPaymentAtLockBoundary(long, boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[method:repeatedEarlyAttemptsPreserveLockedState()] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:declinedPaymentAtLockBoundary(long, int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:zeroAmountStillRequiresAnAcceptedPayment()] (1 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[method:overflowedDeadlinePermitsImmediateRetry()] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:failedPaymentThreshold(int)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.whitebox.CACCWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CACCWhiteBoxTest]/[method:C03_CD_false_olderRegularParticipant()] (5 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:ineligiblePaymentPartitions(java.lang.String)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:usesNormalizedCaseSensitiveIdsAndIgnoresDuplicateRegistrations()] (0 ms)</li><li>edu.university.enrollment.blackbox.PricingBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PricingBlackBoxTest]/[method:prerequisiteWaiverDoesNotReplacePlacementForLoyalty()] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:lockDeadlineOverflowBoundary(long, long)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:successfulPaymentResetsFailureCounter(int)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#7] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:failedPaymentThreshold(int)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:declinedPaymentAtLockBoundary(long, int, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#8] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:acceptedPaymentAtLockBoundary(long, boolean)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:characterizesLockDeadlineOverflowAtLargestEpochMinute()] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:lockDeadlineOverflowBoundary(long, long)]/[test-template-invocation:#3] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:fillsMultipleSeatsAndWaitlistsAtCapacity()] (0 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:invalidCancellationPreservesState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#6] (1 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:acceptedPaymentAtLockBoundary(long, boolean)]/[test-template-invocation:#3] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:transitionPairLockThenFailedRecovery()] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:invalidCancellationPreservesState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#2] (1 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:ineligiblePaymentPartitions(java.lang.String)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:acceptsPaymentAfterTwoFailuresAndResetsAttemptCounter()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#5] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:queriesAndPricingDoNotUnlockParticipant()] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:lookupUsesExactStoredKey()] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#1] (2 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:characterizesPriceOverflowAtLargestAcceptedBasePrice()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#3] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:pendingCancellationReleasesSeatWithoutPromotion()] (0 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:ineligiblePaymentPartitions(java.lang.String)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:failedPaymentAtUnlockImmediatelyRelocksWithRetainedAttemptCount()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#6] (1 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:declinedPaymentAtLockBoundary(long, int, long)]/[test-template-invocation:#2] (2 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#2] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#3] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#5] (1 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#3] (2 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:refundWithEmptyWaitlistReleasesTheSeat()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:refundQueueSizeBoundary(int)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:enforcesAdvancedPrerequisiteWithPlacementOrScholarshipWaiver()] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesScholarshipLoyaltyAtOlderAgesAndCapsDiscount(int, long)]/[test-template-invocation:#4] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:transitionPairLockThenSuccessfulRecovery()] (0 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:refundQueueSizeBoundary(int)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:cancellingPendingPaymentFreesSeatWithoutPromotingWaitlist()] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:rejectsPaymentForWaitlistedRejectedAndCancelledRecordsWithoutAudit()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:exposesAnImmutableWaitlistSnapshotAndUnmodifiableLiveAuditLog()] (2 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:cancelledWaiterIsSkippedDuringFifoPromotion()] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:unlocksOnlyWhenPayIsCalledAtOrAfterTheDeadline(long)]/[test-template-invocation:#2] (1 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:refundQueueSizeBoundary(int)]/[test-template-invocation:#2] (2 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[method:transitionPairPromotionThenPayment()] (0 ms)</li><li>edu.university.enrollment.mutation.WaitlistMutationTest.[engine:junit-jupiter]/[class:edu.university.enrollment.mutation.WaitlistMutationTest]/[method:M3_rejectedRecordMustNotBePromoted()] (3 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P10_validScholarshipParticipant()] (6 ms)</li><li>edu.university.enrollment.mutation.WaitlistMutationTest.[engine:junit-jupiter]/[class:edu.university.enrollment.mutation.WaitlistMutationTest]/[method:M2_missingRecordMustBeSkipped()] (4 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:enrolledCancellationsRefundAndPromoteOneParticipantInFifoOrder()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:appliesLoyaltyDiscountToRegularParticipantsOnlyWhenEligible(int, int, boolean, long)]/[test-template-invocation:#1] (14 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:unlocksOnlyWhenPayIsCalledAtOrAfterTheDeadline(long)]/[test-template-invocation:#1] (7 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[method:reportsTheFirstValidationFailureAndKeepsRejectedIdProcessed()] (35 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[test-template:evaluatesPrerequisite(boolean, boolean, boolean)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#7] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#8] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#6] (1 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[test-template:evaluatesPrerequisiteWithPlacementAndWaiver(boolean, boolean, boolean, boolean)]/[test-template-invocation:#1] (3 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:regularPrerequisitePartitions(boolean, boolean, boolean)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipPrerequisitePartitions(boolean, boolean, boolean, boolean)]/[test-template-invocation:#5] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#6] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#6] (0 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P06_failedPrerequisite()] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:scholarshipRegistrationBoundaries(int, boolean)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P08_negativeScholarship()] (0 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P09_scholarshipAboveMaximum()] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveScholarshipLimits(int, long)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[method:storesScholarshipFieldsAndInheritsIdNormalization()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:trimsIdAndStoresConstructorValues()] (2 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blankIdsAreRejected(java.lang.String)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blankIdsAreRejected(java.lang.String)]/[test-template-invocation:#4] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blankIdsAreRejected(java.lang.String)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blankIdsAreRejected(java.lang.String)]/[test-template-invocation:#2] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:rejectsEmptyAndWhitespaceOnlyIds(java.lang.String)]/[test-template-invocation:#3] (0 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:retainsOutOfRangeValuesForEnrollmentValidation()] (3 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P01_blankId()] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#6] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:enforcesInclusiveAgeLimits(int, boolean)]/[test-template-invocation:#6] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:rejectsEmptyAndWhitespaceOnlyIds(java.lang.String)]/[test-template-invocation:#2] (1 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:registrationAgeBoundaries(int, boolean)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P02_ageBelowMinimum()] (0 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P04_blacklistedParticipant()] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:completedCourseBoundaries(int, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[test-template:blacklistPartitions(boolean)]/[test-template-invocation:#1] (1 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P03_ageAboveMaximum()] (0 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:validatesHistoryAndStoresPriceForValidHistory(int, long)]/[test-template-invocation:#1] (0 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:duplicateRegistrationPreservesEveryStoredState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#6] (0 ms)</li><li>edu.university.enrollment.blackbox.FSMBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.FSMBlackBoxTest]/[test-template:invalidCancellationPreservesState(edu.university.enrollment.CourseEnrollment$Status)]/[test-template-invocation:#4] (1 ms)</li><li>edu.university.enrollment.blackbox.PaymentBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.PaymentBlackBoxTest]/[test-template:ineligiblePaymentPartitions(java.lang.String)]/[test-template-invocation:#4] (1 ms)</li><li>edu.university.enrollment.baseline_ai.CourseEnrollmentTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.CourseEnrollmentTest]/[test-template:rejectsEmptyAndWhitespaceOnlyIds(java.lang.String)]/[test-template-invocation:#1] (5 ms)</li><li>edu.university.enrollment.whitebox.CFGWhiteBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.whitebox.CFGWhiteBoxTest]/[method:P05_negativeCompletedCourses()] (2 ms)</li><li>edu.university.enrollment.blackbox.RegistrationBlackBoxTest.[engine:junit-jupiter]/[class:edu.university.enrollment.blackbox.RegistrationBlackBoxTest]/[method:nullIdIsInvalidAtConstruction()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.ScholarshipParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ScholarshipParticipantTest]/[method:rejectsNullIdThroughBaseConstructor()] (1 ms)</li><li>edu.university.enrollment.baseline_ai.ParticipantTest.[engine:junit-jupiter]/[class:edu.university.enrollment.baseline_ai.ParticipantTest]/[method:rejectsNullId()] (1 ms)</li>
+</ul>
+
+<br/>
+
+Report generated by <a href='https://pitest.org'>PIT</a> 1.20.4
+
+</body>
+</html>
