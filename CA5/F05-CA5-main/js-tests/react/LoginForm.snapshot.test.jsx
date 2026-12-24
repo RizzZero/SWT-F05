@@ -1,5 +1,11 @@
 import React from 'react';
-import renderer from 'react-test-renderer';
+import { render } from '@testing-library/react';
 import LoginForm from '../../js/react/LoginForm';
 
-test.todo('matches the approved LoginForm snapshot');
+test('matches the approved LoginForm snapshot', () => {
+    const { asFragment } = render(
+        <LoginForm onSubmit={jest.fn()} />
+    );
+
+    expect(asFragment()).toMatchSnapshot();
+});
