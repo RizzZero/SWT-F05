@@ -33,6 +33,9 @@ public class CatalogService {
         return titleRepository.findById(id)
                 .orElseThrow(() -> new IllegalArgumentException("Title not found."));
     }
+    public int getCatalogSize() {
+    	return titleRepository.findAll().size();
+     }
 
     public List<String> getGenres() {
         return titleRepository.findAll().stream()

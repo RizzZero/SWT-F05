@@ -10,10 +10,10 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 
 @Repository
-public class InMemoryMediaTitleStore implements MediaTitleRepository {
+public class InMemoryMediaTitleRepository implements MediaTitleRepository {
     private final Map<String, MediaTitle> titles;
 
-    public InMemoryMediaTitleStore() {
+    public InMemoryMediaTitleRepository() {
         List<MediaTitle> seedTitles = List.of(
                 new MediaTitle("arrival", "Arrival", "Movie", "Sci-Fi", 2016, 116, 7.9, "Denis Villeneuve",
                         "A linguist works with the military to communicate with mysterious visitors."),
